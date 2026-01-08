@@ -1,0 +1,79 @@
+/* ===== Turno do Siri Cascudo - tema global ===== */
+:root{
+  --tsc-blue-900:#0b2a52;
+  --tsc-blue-700:#1f57a6;
+  --tsc-blue-500:#2a74d6;
+
+  --tsc-cyan-200:#a6d2e9;
+  --tsc-cyan-100:#d9f1ff;
+
+  --tsc-yellow-300:#fdf065;
+  --tsc-yellow-500:#e8cf2b;
+  --tsc-yellow-700:#ccac18;
+
+  --tsc-ink:#0f172a;
+  --tsc-muted:#64748b;
+
+  --tsc-card:#ffffff;
+  --tsc-border: rgba(15, 23, 42, .10);
+
+  --tsc-radius-xl: 18px;
+  --tsc-radius-lg: 14px;
+
+  --tsc-shadow: 0 14px 40px rgba(2, 8, 23, .12);
+  --tsc-shadow-soft: 0 10px 25px rgba(2, 8, 23, .10);
+}
+
+html, body { height: 100%; }
+body{
+  color: var(--tsc-ink);
+  background:
+    radial-gradient(1000px 450px at 15% 10%, rgba(42,116,214,.22), transparent 55%),
+    radial-gradient(900px 400px at 85% 15%, rgba(166,210,233,.35), transparent 55%),
+    radial-gradient(900px 420px at 55% 95%, rgba(253,240,101,.16), transparent 55%),
+    linear-gradient(180deg, #f7fbff, #f2f7ff);
+}
+
+/* Links e foco mais “bonito” */
+a { text-decoration: none; }
+:focus-visible{
+  outline: 3px solid rgba(166,210,233,.9);
+  outline-offset: 2px;
+  border-radius: 10px;
+}
+
+/* Um “tchan” nos cards */
+.card{
+  border-radius: var(--tsc-radius-xl);
+  border: 1px solid var(--tsc-border);
+  box-shadow: var(--tsc-shadow-soft);
+}
+
+/* Botões com cara de app (sem brigar com Bootstrap) */
+.btn{
+  border-radius: var(--tsc-radius-lg);
+}
+.btn-primary{
+  background: linear-gradient(180deg, var(--tsc-blue-500), var(--tsc-blue-700));
+  border: none;
+  box-shadow: 0 10px 18px rgba(31,87,166,.22);
+}
+.btn-primary:hover{
+  filter: brightness(1.03);
+}
+.btn-outline-primary{
+  border-color: rgba(31,87,166,.35);
+}
+.btn-outline-secondary{
+  border-color: rgba(100,116,139,.35);
+}
+
+/* Inputs mais “premium” */
+.form-control, .form-select{
+  border-radius: 14px;
+  border-color: rgba(15,23,42,.14);
+}
+.form-control:focus, .form-select:focus{
+  border-color: rgba(42,116,214,.55);
+  box-shadow: 0 0 0 .25rem rgba(166,210,233,.45);
+}

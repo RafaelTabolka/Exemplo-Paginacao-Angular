@@ -1,0 +1,21 @@
+<ul class="list-group mb-3">
+  @for (o of pagedOrders(); track o.id) {
+    <li class="list-group-item">{{ o.client }}</li>
+  }
+</ul>
+
+<ul class="pagination">
+  <li class="page-item" [class.disabled]="page === 1">
+    <button class="page-link" (click)="goToPage(page - 1)">Anterior</button>
+  </li>
+
+  @for (p of pages(); track p) {
+    <li class="page-item" [class.active]="p === page">
+      <button class="page-link" (click)="goToPage(p)">{{ p }}</button>
+    </li>
+  }
+
+  <li class="page-item" [class.disabled]="page === totalPages()">
+    <button class="page-link" (click)="goToPage(page + 1)">Próxima</button>
+  </li>
+</ul>
